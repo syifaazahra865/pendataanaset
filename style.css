@@ -1,0 +1,33 @@
+body {
+  font-family: Arial;
+  background: #ecfeff;
+  padding: 20px;
+}
+
+h1, h2, h3 {
+  color: #065f46;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th {
+  background: #065f46;
+  color: white;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.btn {
+  background: #065f46;
+  color: white;
+  padding: 8px 12px;
+  text-decoration: none;
+  border-radius: 5px;
+}
